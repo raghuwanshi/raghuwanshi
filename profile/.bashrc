@@ -132,4 +132,10 @@ export set PS2='\[\e[22;33m\]'"$PS2"'\[\e[0m\]' # Let's make secondary prompt ye
 #Weather Info
 #wthr
 
+# Fonts not compatible for weathers
+#curl wttr.in?format="%l\nSunset:+%s,+Moon:+%m%M\nWeather:+%c%t+(Feels+like:%f)"
 
+# Load Angular CLI autocompletion for interactive shells.
+#if [[ $- == *i* ]]; then
+#  source <(ng completion script)
+#fi

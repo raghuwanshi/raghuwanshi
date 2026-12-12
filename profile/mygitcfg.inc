@@ -18,6 +18,10 @@
 [fetch]
 	recurseSubmodules = true
 
+# Parallel checkout usually delivers better performance on SSDs.
+[checkout]
+	workers = 3
+
 # Submodule update will always be recurssive
 [submodule]
 	recurse = true
