@@ -12,6 +12,7 @@ set main-view-date-display = relative-compact
 set main-view-id-display = yes
 set main-view-commit-title-overflow = 50
 
+set diff-options = --ignore-all-space --ignore-blank-lines
 
 
 

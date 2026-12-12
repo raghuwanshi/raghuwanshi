@@ -22,6 +22,14 @@
 [submodule]
 	recurse = true
 
+[status]
+	submodulesummary = true
+	showStash = true
+
+# Show change detals for submodules.
+[diff]
+	submodule = log
+
 # Typing mistakes will autocorrect and execute after this timespan.
 # You can cancel <Ctrl-C> if the autocorrection is not desired one.
 [help]
@@ -42,7 +50,7 @@
 # Use 3 way merge style to resolve conflicts.
 # Merge tool is kdiff3 (Only kdiff3 and VIM support 3-way merge)
 [merge]
-	ff = only
+#	ff = only
 	gpgSign = true
 	conflictStyle = diff3
 	tool = kdiff3
